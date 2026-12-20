@@ -4,7 +4,7 @@ Static HTML/CSS; no build dependencies.
 ## Before publishing
 - Replace SUPPORT_EMAIL_TO_CONFIGURE in support.html with your real monitored support email.
 - Review privacy.html, google-data.html and terms.html against actual app/backend behavior, especially token storage, retention, deletion, sharing and Limited Use commitments. Add exact retention periods and operator contact details. These are draft policies, not an audit.
-- Add a real APK download link in index.html when ready.
+- The APK download button links to https://github.com/prajasmp/PrajaYtStream/releases. Ensure the repository and release are public and an APK is attached.
 
 ## Deploy
 1. Upload contents of this folder to a GitHub repository root.
